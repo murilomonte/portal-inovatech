@@ -1,8 +1,8 @@
 title: "INOVATECH — Hub de Inovação & Fábrica de Soluções"
 description: "Hub de inovação e engenharia de software aplicada · IFPI Campus Teresina Central & Piauí Gov Tech"
 lang: pt-BR
-url: "https://inovatech-ifpi.github.io"
-baseurl: "/portal"
+url: "https://murilomonte.github.io"
+baseurl: "/portal-inovatech"
 markdown: kramdown
 permalink: pretty
 header_pages:
